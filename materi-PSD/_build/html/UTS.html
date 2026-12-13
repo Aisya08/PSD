@@ -36,7 +36,7 @@
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -55,7 +55,7 @@
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
@@ -66,6 +66,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Pemetaan &amp; Klasifikasi Tutupan Lahan Provinsi Jawa Timur Menggunakan Citra Satelit Sentinel-2A dan Random Forest" href="Pemetaan%20%26%20Klasifikasi%20Tutupan%20Lahan%20Provinsi%20Jawa%20Timur.html" />
     <link rel="prev" title="TUGAS 2" href="TUGAS%202%20%E2%80%94%20PEMETAAN%20DAN%20KLASIFIKASI%20LAHAN%20MENGGUNAKAN%20CITRA%20SENTINEL-2A.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -267,6 +268,7 @@
 
 <li class="toctree-l1"><a class="reference internal" href="TUGAS%202%20%E2%80%94%20PEMETAAN%20DAN%20KLASIFIKASI%20LAHAN%20MENGGUNAKAN%20CITRA%20SENTINEL-2A.html">TUGAS 2</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">UTS = Klasifikasi Tutupan Lahan Jawa Timur Berbasis Citra Satelit Sentinel-2 dan Algoritma Random Forest</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Pemetaan%20%26%20Klasifikasi%20Tutupan%20Lahan%20Provinsi%20Jawa%20Timur.html">Pemetaan &amp; Klasifikasi Tutupan Lahan Provinsi Jawa Timur Menggunakan Citra Satelit Sentinel-2A dan Random Forest</a></li>
 </ul>
 
     </div>
@@ -634,9 +636,9 @@
 <h3>3.2 Alur Operasional Bisnis: Ambil - Proses - Klasifikasi - Dapet Informasi<a class="headerlink" href="#alur-operasional-bisnis-ambil-proses-klasifikasi-dapet-informasi" title="Link to this heading">#</a></h3>
 <p>Proyek ini mengadopsi kerangka kerja sistemik berorientasi luaran dengan alur operasional utama:</p>
 <div class="highlight-mermaid notranslate"><div class="highlight"><pre><span></span>flowchart LR
-    A[&quot;1. AMBIL&lt;br&gt;Citra Sentinel-2 L2A&lt;br&gt;&amp; Redigitasi GeoJSON&quot;] --&gt; B[&quot;2. PROSES&lt;br&gt;Koreksi Reflektansi BOA,&lt;br&gt;Ekstraksi &amp; Topologi&quot;]
-    B --&gt; C[&quot;3. KLASIFIKASI&lt;br&gt;Random Forest 5 Kelas&lt;br&gt;(Kombinasi B8A-B11-B04)&quot;]
-    C --&gt; D[&quot;4. DAPET INFORMASI&lt;br&gt;Peta Tutupan Lahan,&lt;br&gt;Metrik Luas (Ha/Km²),&lt;br&gt;Diseminasi WebGIS &amp; Streamlit&quot;]
+    A["1. AMBIL&lt;br&gt;Citra Sentinel-2 L2A&lt;br&gt;&amp; Redigitasi GeoJSON"] --&gt; B["2. PROSES&lt;br&gt;Koreksi Reflektansi BOA,&lt;br&gt;Ekstraksi &amp; Topologi"]
+    B --&gt; C["3. KLASIFIKASI&lt;br&gt;Random Forest 5 Kelas&lt;br&gt;(Kombinasi B8A-B11-B04)"]
+    C --&gt; D["4. DAPET INFORMASI&lt;br&gt;Peta Tutupan Lahan,&lt;br&gt;Metrik Luas (Ha/Km²),&lt;br&gt;Diseminasi WebGIS &amp; Streamlit"]
 </pre></div>
 </div>
 <ol class="arabic simple">
@@ -992,28 +994,28 @@ $<span class="math notranslate nohighlight">\(\text{Resolusi Bujur} \approx 0{,}
 <section id="diagram-alur-kerja-proyek-mermaid">
 <h3>7.1 Diagram Alur Kerja Proyek (Mermaid)<a class="headerlink" href="#diagram-alur-kerja-proyek-mermaid" title="Link to this heading">#</a></h3>
 <div class="highlight-mermaid notranslate"><div class="highlight"><pre><span></span>flowchart TD
-    A[&quot;Citra Sentinel-2 L2A BOA&lt;br&gt;(B03, B04, B08, B8A, B11)&lt;br&gt;Resolusi Efektif ~47,5m&quot;] --&gt; B[&quot;Digitasi ROI GeoJSON&lt;br&gt;(60 Poligon Bersih)&quot;]
-    B --&gt; C[&quot;Ekstraksi Piksel (01_ekstraksi)&lt;br&gt;training_pixel.csv (758 Piksel)&quot;]
+    A["Citra Sentinel-2 L2A BOA&lt;br&gt;(B03, B04, B08, B8A, B11)&lt;br&gt;Resolusi Efektif ~47,5m"] --&gt; B["Digitasi ROI GeoJSON&lt;br&gt;(60 Poligon Bersih)"]
+    B --&gt; C["Ekstraksi Piksel (01_ekstraksi)&lt;br&gt;training_pixel.csv (758 Piksel)"]
     
-    C --&gt; D[&quot;Stratified Data Split (80:20)&lt;br&gt;Latih: 606 px | Uji: 152 px&quot;]
-    D --&gt; E[&quot;Pelatihan Random Forest&lt;br&gt;n_estimators=200, class_weight=balanced&quot;]
-    E --&gt; F[&quot;Evaluasi Kuantitatif Uji&lt;br&gt;Akurasi: 92,76% | F1-Score | Confusion Matrix&quot;]
+    C --&gt; D["Stratified Data Split (80:20)&lt;br&gt;Latih: 606 px | Uji: 152 px"]
+    D --&gt; E["Pelatihan Random Forest&lt;br&gt;n_estimators=200, class_weight=balanced"]
+    E --&gt; F["Evaluasi Kuantitatif Uji&lt;br&gt;Akurasi: 92,76% | F1-Score | Confusion Matrix"]
     
-    E --&gt; G[&quot;Model Tersimpan&lt;br&gt;random_forest_jatim.pkl&quot;]
-    G --&gt; H[&quot;Inferensi Penuh Citra&lt;br&gt;(1.186.250 Piksel)&quot;]
+    E --&gt; G["Model Tersimpan&lt;br&gt;random_forest_jatim.pkl"]
+    G --&gt; H["Inferensi Penuh Citra&lt;br&gt;(1.186.250 Piksel)"]
     
-    H --&gt; I[&quot;Raster Mentah Awal&lt;br&gt;hasil_klasifikasi_jatim.tif&quot;]
-    I --&gt; J{&quot;Identifikasi Masalah Spasial&quot;}
+    H --&gt; I["Raster Mentah Awal&lt;br&gt;hasil_klasifikasi_jatim.tif"]
+    I --&gt; J{"Identifikasi Masalah Spasial"}
     
-    J --&gt;|&quot;Bangunan di Laut &amp; Mangrove Meledak&quot;| K[&quot;Edge-Connected Sea Mask &amp; MNDWI&lt;br&gt;(14_perbaiki &amp; 16_perbaiki)&quot;]
-    J --&gt;|&quot;Hutan Tertukar Sawah di Awan Pegunungan&quot;| L[&quot;Restorasi Kontur Foothill Curve&lt;br&gt;(18_harmonisasi &amp; 19_restorasi)&quot;]
+    J --&gt;|"Bangunan di Laut &amp; Mangrove Meledak"| K["Edge-Connected Sea Mask &amp; MNDWI&lt;br&gt;(14_perbaiki &amp; 16_perbaiki)"]
+    J --&gt;|"Hutan Tertukar Sawah di Awan Pegunungan"| L["Restorasi Kontur Foothill Curve&lt;br&gt;(18_harmonisasi &amp; 19_restorasi)"]
     
-    K --&gt; M[&quot;Raster Harmonisasi Final&lt;br&gt;hasil_klasifikasi_jatim_FINAL.tif&quot;]
+    K --&gt; M["Raster Harmonisasi Final&lt;br&gt;hasil_klasifikasi_jatim_FINAL.tif"]
     L --&gt; M
     
-    M --&gt; N[&quot;Konversi Aset WebGIS&lt;br&gt;web/assets/ (PNG Transparan)&quot;]
-    N --&gt; O[&quot;WebGIS Statis Interaktif&lt;br&gt;Leaflet.js + Glassmorphism UI&quot;]
-    O --&gt; P[&quot;Embedded WebGIS di HackMD&lt;br&gt;(Iframe Interaktif Terpasang)&quot;]
+    M --&gt; N["Konversi Aset WebGIS&lt;br&gt;web/assets/ (PNG Transparan)"]
+    N --&gt; O["WebGIS Statis Interaktif&lt;br&gt;Leaflet.js + Glassmorphism UI"]
+    O --&gt; P["Embedded WebGIS di HackMD&lt;br&gt;(Iframe Interaktif Terpasang)"]
 </pre></div>
 </div>
 </section>
@@ -1362,17 +1364,17 @@ Bentang alam lereng pegunungan di sisi barat garis kontur dikembalikan menjadi <
 <section id="alur-kerja-webgis-mermaid">
 <h3>9.5 Alur Kerja WebGIS (Mermaid)<a class="headerlink" href="#alur-kerja-webgis-mermaid" title="Link to this heading">#</a></h3>
 <div class="highlight-mermaid notranslate"><div class="highlight"><pre><span></span>flowchart LR
-    A[&quot;GeoTIFF Master&lt;br&gt;hasil_klasifikasi_jatim_FINAL.tif&quot;] --&gt; B[&quot;prepare_map.py&lt;br&gt;(Masking RGBA per Kelas)&quot;]
-    B --&gt; C[&quot;5 Layer PNG Transparan&lt;br&gt;(web/assets/)&quot;]
-    B --&gt; D[&quot;Metadata Georeferensi&lt;br&gt;(web/data/bounds.json)&quot;]
+    A["GeoTIFF Master&lt;br&gt;hasil_klasifikasi_jatim_FINAL.tif"] --&gt; B["prepare_map.py&lt;br&gt;(Masking RGBA per Kelas)"]
+    B --&gt; C["5 Layer PNG Transparan&lt;br&gt;(web/assets/)"]
+    B --&gt; D["Metadata Georeferensi&lt;br&gt;(web/data/bounds.json)"]
     
-    C --&gt; E[&quot;Leaflet.js L.imageOverlay&quot;]
+    C --&gt; E["Leaflet.js L.imageOverlay"]
     D --&gt; E
-    F[&quot;training_...clean.geojson&lt;br&gt;(web/data/)&quot;] --&gt; G[&quot;Leaflet.js L.geoJSON&quot;]
+    F["training_...clean.geojson&lt;br&gt;(web/data/)"] --&gt; G["Leaflet.js L.geoJSON"]
     
-    E --&gt; H[&quot;Aplikasi WebGIS Mandiri&lt;br&gt;(web/index.html)&quot;]
+    E --&gt; H["Aplikasi WebGIS Mandiri&lt;br&gt;(web/index.html)"]
     G --&gt; H
-    H --&gt; I[&quot;Embedded Iframe Interaktif&lt;br&gt;Langsung di Dokumen HackMD&quot;]
+    H --&gt; I["Embedded Iframe Interaktif&lt;br&gt;Langsung di Dokumen HackMD"]
 </pre></div>
 </div>
 </section>
@@ -1423,9 +1425,9 @@ Agar dosen atau penilai dapat langsung membuka dan menguji aplikasi web secara d
 <h3>9.8 Dashboard Analitik Streamlit (Alur: Ambil - Proses - Klasifikasi - Dapet Informasi)<a class="headerlink" href="#dashboard-analitik-streamlit-alur-ambil-proses-klasifikasi-dapet-informasi" title="Link to this heading">#</a></h3>
 <p>Sebagai pemenuhan instruksi tugas (<em>“#Di deploy di streamlit - Ambil-proses-klasifikasi-dapet informasi”</em>), proyek ini menyediakan aplikasi dashboard Python berbasis <strong>Streamlit dan Folium</strong> pada folder <code class="docutils literal notranslate"><span class="pre">web_klasifikasi_jatim/app.py</span></code>.</p>
 <div class="highlight-mermaid notranslate"><div class="highlight"><pre><span></span>flowchart LR
-    A[&quot;1. AMBIL&lt;br&gt;Auto-Detect / Upload&lt;br&gt;GeoTIFF Klasifikasi&quot;] --&gt; B[&quot;2. PROSES&lt;br&gt;Rasterio Reprojection,&lt;br&gt;Masking &amp; Ekstraksi&quot;]
-    B --&gt; C[&quot;3. KLASIFIKASI&lt;br&gt;Peta Folium Interaktif&lt;br&gt;&amp; Layer Poligon GeoJSON&quot;]
-    C --&gt; D[&quot;4. DAPET INFORMASI&lt;br&gt;Kalkulasi Hektar/Km²,&lt;br&gt;Grafik Batang &amp; Ekspor CSV&quot;]
+    A["1. AMBIL&lt;br&gt;Auto-Detect / Upload&lt;br&gt;GeoTIFF Klasifikasi"] --&gt; B["2. PROSES&lt;br&gt;Rasterio Reprojection,&lt;br&gt;Masking &amp; Ekstraksi"]
+    B --&gt; C["3. KLASIFIKASI&lt;br&gt;Peta Folium Interaktif&lt;br&gt;&amp; Layer Poligon GeoJSON"]
+    C --&gt; D["4. DAPET INFORMASI&lt;br&gt;Kalkulasi Hektar/Km²,&lt;br&gt;Grafik Batang &amp; Ekspor CSV"]
 </pre></div>
 </div>
 <section id="rincian-alur-kerja-streamlit">
@@ -1494,7 +1496,7 @@ Ketika laporan ini dipublikasikan secara daring ke platform <strong><a class="re
 <ol class="arabic">
 <li><p>Inisialisasi dan push folder proyek ke repositori GitHub:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>add<span class="w"> </span>web/
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;Deploy WebGIS static&quot;</span>
+git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Deploy WebGIS static"</span>
 git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>main
 </pre></div>
 </div>
@@ -1686,6 +1688,15 @@ git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </
         <p class="prev-next-subtitle">previous</p>
         <p class="prev-next-title">TUGAS 2</p>
       </div>
+    </a>
+    <a class="right-next"
+       href="Pemetaan%20%26%20Klasifikasi%20Tutupan%20Lahan%20Provinsi%20Jawa%20Timur.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Pemetaan &amp; Klasifikasi Tutupan Lahan Provinsi Jawa Timur Menggunakan Citra Satelit Sentinel-2A dan Random Forest</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
     </a>
 </div>
                 </footer>
