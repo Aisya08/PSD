@@ -1,11 +1,9 @@
 ---
-title: 'UTS = Klasifikasi Tutupan Lahan Jawa Timur Berbasis Citra Satelit Sentinel-2 dan Algoritma Random Forest'
-
+title: Untitled
 
 ---
 
-# UTS 
-## Klasifikasi Tutupan Lahan Jawa Timur Berbasis Citra Satelit Sentinel-2 dan Algoritma Random Forest
+# UTS = Klasifikasi Tutupan Lahan Jawa Timur Berbasis Citra Satelit Sentinel-2 dan Algoritma Random Forest
 
 
 ---
