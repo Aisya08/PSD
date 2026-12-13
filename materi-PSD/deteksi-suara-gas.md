@@ -1,7 +1,4 @@
----
-title: Catatan_Tahapan_Project_Deteksi_Suara_Kebocoran_Gas (2).md
 
----
 
 # Catatan Tahapan Pengerjaan Project: Sistem Deteksi Suara Kebocoran Gas/Pipa Berbasis Random Forest dengan Noise Reduction dan Klasifikasi Multikelas
 
