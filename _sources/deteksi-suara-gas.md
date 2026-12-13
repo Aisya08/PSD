@@ -319,39 +319,39 @@ Kesimpulan: struktur model 4 kelas sesuai konfigurasi yang diharapkan dan ekstra
 
 **Gambar 1 — Perbandingan fitur Normal vs Bocor (Tahap 4).** `flatness_mean` dan `flatness_std` pada kelas normal hampir 0, sedangkan bocor lebih tinggi. `mfcc_8_mean` dan `mfcc_2_mean` juga terpisah jelas.
 
-![image alt](g1.png)
+![Gambar 1](g1.png)
 
 **Gambar 2 — 15 fitur terpenting Random Forest Normal vs Bocor (Tahap 5).** `flatness_mean` dan `flatness_std` paling berpengaruh.
 
-![image alt](g2.png)
+![Gambar 2](g2.png)
 
 **Gambar 3 — Confusion matrix Normal vs Bocor (Tahap 5).** 113 normal dan 108 bocor semuanya benar, tanpa salah prediksi.
 
-![image alt](g3.png)
+![Gambar 3](g3.png)
 
 **Gambar 4 — Akurasi StratifiedGroupKFold 5 fold (Tahap 5).** Fold 1 sekitar 99,3%, fold 2–5 mencapai 100%, rata-rata 99,87%.
 
-![image alt](g4.png)
+![Gambar 4](g4.png)
 
 **Gambar 5 — Bentuk gelombang contoh rekaman (Tahap 6).** Menunjukkan bagian rekaman yang berbunyi dan yang senyap.
 
-![image alt](g5.png)
+![Gambar 5](g5.png)
 
 **Gambar 6 — RMS per frame dalam dB dengan ambang −30, −35, −40 dB (Tahap 6).** Garis di atas ambang menandai bagian yang aktif.
 
-![image alt](g6.png)
+![Gambar 6](g6.png)
 
 **Gambar 7 — Confusion matrix Random Forest 4 kategori (Tahap 6).** AC banyak diprediksi Kipas (145 dari 174), Ular banyak diprediksi Desis manusia (12 dari 16).
 
-![image alt](g7.png)
+![Gambar 7](g7.png)
 
 **Gambar 8 — 20 fitur terpenting Random Forest 4 kategori (Tahap 6).** `mfcc_4_mean`, `zcr_mean`, dan `rms_mean` teratas.
 
-![image alt](g8.png)
+![Gambar 8](g8.png)
 
 **Gambar 9 — Ketahanan terhadap noise (Tahap 8).** Akurasi dan F1 macro turun tajam di SNR 5 dB ke bawah. Grafik ini dibuat ulang dari tabel hasil notebook, bukan gambar asli notebook.
 
-![image alt](g9.png)
+![Gambar 9](g9.png)
 
 ## Lampiran B — Struktur Folder Proyek
 
