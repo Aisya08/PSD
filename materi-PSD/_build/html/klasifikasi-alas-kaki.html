@@ -529,7 +529,7 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="klasifikasi-kerapian-alas-kaki">
+  <section id="klasifikasi-kerapian-alas-kaki">
 <h1>Klasifikasi Kerapian Alas Kaki<a class="headerlink" href="#klasifikasi-kerapian-alas-kaki" title="Link to this heading">#</a></h1>
 <section id="latar-belakang-dan-permasalahan">
 <h2>Latar belakang dan permasalahan<a class="headerlink" href="#latar-belakang-dan-permasalahan" title="Link to this heading">#</a></h2>
@@ -569,7 +569,7 @@
 </div>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="business-understanding">
+<section id="business-understanding">
 <h1>Business Understanding<a class="headerlink" href="#business-understanding" title="Link to this heading">#</a></h1>
 <section id="apa-itu-klasifikasi">
 <h2>Apa itu klasifikasi?<a class="headerlink" href="#apa-itu-klasifikasi" title="Link to this heading">#</a></h2>
@@ -585,7 +585,7 @@
 <p><strong>Manfaat:</strong> memberi dasar sistem penilaian kerapian otomatis, serta bahan belajar</p>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="data-understanding">
+<section id="data-understanding">
 <h1>Data Understanding<a class="headerlink" href="#data-understanding" title="Link to this heading">#</a></h1>
 <section id="sumber-dan-struktur-dataset">
 <h2>Sumber dan struktur dataset<a class="headerlink" href="#sumber-dan-struktur-dataset" title="Link to this heading">#</a></h2>
@@ -665,7 +665,7 @@
 </ul>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="data-preparation">
+<section id="data-preparation">
 <h1>Data Preparation<a class="headerlink" href="#data-preparation" title="Link to this heading">#</a></h1>
 <div class="pst-scrollable-table-container"><table class="table">
 <thead>
@@ -726,9 +726,9 @@
 <div class="info docutils">
 <p>Parameter preprocessing dan fitur didefinisikan di satu berkas (<code class="docutils literal notranslate"><span class="pre">config.py</span></code>) dan salinannya disimpan di dalam file model, sehingga aplikasi selalu memakai pengaturan yang sama dengan training.</p>
 </div>
-</section>
 <hr class="docutils" />
-<section class="tex2jax_ignore mathjax_ignore" id="feature-extraction-dan-seleksi-fitur">
+</section>
+<section id="feature-extraction-dan-seleksi-fitur">
 <h1>Feature Extraction dan Seleksi Fitur<a class="headerlink" href="#feature-extraction-dan-seleksi-fitur" title="Link to this heading">#</a></h1>
 <p>Ekstraksi fitur mengubah gambar menjadi deretan angka yang menggambarkan karakteristiknya. Notebook mengekstrak empat kelompok fitur dari setiap gambar:</p>
 <div class="pst-scrollable-table-container"><table class="table">
@@ -852,10 +852,10 @@
 </table>
 </div>
 <p>Kelompok yang terpilih: GLCM + warna (21 fitur). Interpretasi: selisih antara peringkat 1 dan peringkat 2 sampai 10 (sekitar 0,006 sampai 0,018) jauh lebih kecil daripada simpangan bakunya (0,03 sampai 0,06). Jadi keunggulan GLCM + warna tipis dan belum tentu nyata. Alasan praktis memilihnya: skor tertinggi, hanya 21 fitur (dibanding 1.700-an pada kombinasi berisi HOG), dan lebih sederhana. Fitur statistik sendirian paling lemah.</p>
-</section>
-</section>
 <hr class="docutils" />
-<section class="tex2jax_ignore mathjax_ignore" id="modeling">
+</section>
+</section>
+<section id="modeling">
 <h1>Modeling<a class="headerlink" href="#modeling" title="Link to this heading">#</a></h1>
 <section id="tahapan-pembangunan-model">
 <h2>Tahapan pembangunan model<a class="headerlink" href="#tahapan-pembangunan-model" title="Link to this heading">#</a></h2>
@@ -919,7 +919,7 @@
 <p><strong>Model terpilih: Random Forest</strong> (500 pohon, kedalaman maksimum 10, <code class="docutils literal notranslate"><span class="pre">class_weight=&quot;balanced&quot;</span></code>) di dalam pipeline dengan StandardScaler.</p>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="evaluation">
+<section id="evaluation">
 <h1>Evaluation<a class="headerlink" href="#evaluation" title="Link to this heading">#</a></h1>
 <p>Evaluasi memakai <strong>42 gambar testing</strong> yang sama sekali tidak dipakai saat pemilihan fitur, pemilihan algoritma, maupun tuning.</p>
 <section id="metrik-yang-digunakan">
@@ -1016,7 +1016,7 @@
 </ul>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="deployment">
+<section id="deployment">
 <h1>Deployment<a class="headerlink" href="#deployment" title="Link to this heading">#</a></h1>
 <section id="penyimpanan-model-pkl">
 <h2>Penyimpanan model (<code class="docutils literal notranslate"><span class="pre">.pkl</span></code>)<a class="headerlink" href="#penyimpanan-model-pkl" title="Link to this heading">#</a></h2>
